@@ -9,6 +9,7 @@ A collection of C programming exercises written while learning the language. Pro
 | `01-basics/` | Output, variables, data types, input, and operators (upcoming) |
 | `02-conditionals/` | `if` / `else`, `switch`, and decision-making programs |
 | `03-functions/` | Functions, parameters, return values, and function prototypes |
+| `04-loops/` | `for`, `while`, `do-while`, and repetition exercises |
 
 ## Programs
 
@@ -18,6 +19,7 @@ A collection of C programming exercises written while learning the language. Pro
 | Calculator | `02-conditionals/` | Performs arithmetic using a `switch` statement |
 | Temperature converter | `02-conditionals/` | Converts temperatures between Celsius, Fahrenheit, and Kelvin |
 | Grade calculator | `03-functions/` | Calculates a total, average, and grade using functions |
+| Digit counter | `04-loops/` | Counts the digits in a positive, negative, or zero integer using a loop |
 
 ## Compile and run
 
