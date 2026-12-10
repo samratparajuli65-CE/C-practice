@@ -6,7 +6,7 @@ A collection of C programming exercises written while learning the language. Pro
 
 | Folder | Topics |
 | --- | --- |
-| `01-basics/` | Output, variables, data types, input, and operators (upcoming) |
+| `01-basics/` | Output, variables, data types, input, and operators |
 | `02-conditionals/` | `if` / `else`, `switch`, and decision-making programs |
 | `03-functions/` | Functions, parameters, return values, and function prototypes |
 | `04-loops/` | `for`, `while`, `do-while`, and repetition exercises |
@@ -20,20 +20,23 @@ A collection of C programming exercises written while learning the language. Pro
 | Temperature converter | `02-conditionals/` | Converts temperatures between Celsius, Fahrenheit, and Kelvin |
 | Grade calculator | `03-functions/` | Calculates a total, average, and grade using functions |
 | Digit counter | `04-loops/` | Counts the digits in a positive, negative, or zero integer using a loop |
+| Countdown | `04-loops/` | Prints numbers from the entered value down to 1 |
+| Prime number identifier | `04-loops/` | Checks whether an entered integer is prime using a `for` loop |
 
 ## Loop practice
 
 I have started learning loops and have practised:
 
 - Using `for`, `while`, and `do-while` loops
-- Printing multiplication tables in ascending and descending order
+- Printing numbers in ascending and descending order
+- Printing multiplication tables
 - Finding sums using loops
 - Adding multiples of a number
 - Calculating factorials
 - Checking whether a number is prime
 - Counting the digits in an integer
 
-The digit counter is currently included in `04-loops/`. I will add the other exercises as I write and improve their programs.
+I will add the other exercises as I write and improve their programs.
 
 ## Compile and run
 
@@ -42,21 +45,16 @@ This repository uses standard C and GCC. On Linux, install GCC if it is not alre
 Compile a program from the repository root:
 
 ```bash
-gcc -std=c11 -Wall -Wextra -pedantic 02-conditionals/calculator.c -o calculator
+gcc -std=c11 -Wall -Wextra -pedantic 04-loops/prime_number_identifier.c -o prime_number_identifier
 ```
 
 Run it:
 
 ```bash
-./calculator
+./prime_number_identifier
 ```
 
-Replace the source-file path and output name to compile a different program. For example:
-
-```bash
-gcc -std=c11 -Wall -Wextra -pedantic 03-functions/grade_calculator.c -o grade_calculator
-./grade_calculator
-```
+Replace the source-file path and output name to compile a different program.
 
 ## Formatting
 
