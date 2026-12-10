@@ -35,7 +35,6 @@ I have started learning loops and have practised:
 - Printing numbers in ascending and descending order
 - Printing multiplication tables
 - Finding sums using loops
-- Adding multiples of a number
 - Calculating factorials
 - Checking whether a number is prime
 - Counting the digits in an integer
