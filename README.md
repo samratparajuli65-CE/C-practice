@@ -19,9 +19,13 @@ A collection of C programming exercises written while learning the language. Pro
 | Calculator | `02-conditionals/` | Performs arithmetic using a `switch` statement |
 | Temperature converter | `02-conditionals/` | Converts temperatures between Celsius, Fahrenheit, and Kelvin |
 | Grade calculator | `03-functions/` | Calculates a total, average, and grade using functions |
-| Digit counter | `04-loops/` | Counts the digits in a positive, negative, or zero integer using a loop |
 | Countdown | `04-loops/` | Prints numbers from the entered value down to 1 |
+| Digit counter | `04-loops/` | Counts the digits in a positive, negative, or zero integer using a loop |
+| Factorial | `04-loops/` | Calculates the factorial of a non-negative integer |
+| Multiplication table | `04-loops/` | Prints the multiplication table of an entered number |
 | Prime number identifier | `04-loops/` | Checks whether an entered integer is prime using a `for` loop |
+| Reverse multiplication table | `04-loops/` | Prints a multiplication table in descending order |
+| Sum of natural numbers | `04-loops/` | Calculates the sum from 1 up to an entered positive integer |
 
 ## Loop practice
 
