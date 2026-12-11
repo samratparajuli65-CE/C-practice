@@ -28,20 +28,12 @@ A collection of C programming exercises written while learning the language. Pro
 | Reverse multiplication table | `04-loops/` | Prints a multiplication table in descending order |
 | Sum of natural numbers | `04-loops/` | Calculates the sum from 1 up to an entered positive integer |
 
-## Loop practice
+## What I learned
 
-I have started learning loops and have practised:
-
-- Using `for`, `while`, and `do-while` loops
-- Printing numbers in ascending and descending order
-- Printing multiplication tables
-- Finding sums using loops
-- Calculating factorials
-- Checking whether a number is prime
-- Counting the digits in an integer
-- Building a number guessing game using a loop and random number generation
-
-I will add the other exercises as I write and improve their programs.
+- In C, chained comparisons such as `1 <= x <= 100` do not check whether `x` is between 1 and 100. Use `x >= 1 && x <= 100` instead.
+- Integer division by 10 can remove the last digit of a number, which makes it useful for counting digits in a loop.
+- A loop's update expression can control a counter, and adjusting that counter is useful when an invalid guess should not count as an attempt.
+- `rand()` generates a pseudo-random value, while `srand(time(0))` seeds it so the guessing game does not use the same sequence every run.
 
 ## Compile and run
 
