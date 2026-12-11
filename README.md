@@ -23,6 +23,7 @@ A collection of C programming exercises written while learning the language. Pro
 | Digit counter | `04-loops/` | Counts the digits in a positive, negative, or zero integer using a loop |
 | Factorial | `04-loops/` | Calculates the factorial of a non-negative integer |
 | Multiplication table | `04-loops/` | Prints the multiplication table of an entered number |
+| Number guessing game | `04-loops/` | Generates a random number from 1 to 100 and gives higher/lower hints until it is guessed |
 | Prime number identifier | `04-loops/` | Checks whether an entered integer is prime using a `for` loop |
 | Reverse multiplication table | `04-loops/` | Prints a multiplication table in descending order |
 | Sum of natural numbers | `04-loops/` | Calculates the sum from 1 up to an entered positive integer |
@@ -38,6 +39,7 @@ I have started learning loops and have practised:
 - Calculating factorials
 - Checking whether a number is prime
 - Counting the digits in an integer
+- Building a number guessing game using a loop and random number generation
 
 I will add the other exercises as I write and improve their programs.
 
