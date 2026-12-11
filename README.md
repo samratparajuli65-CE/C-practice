@@ -16,6 +16,7 @@ A collection of C programming exercises written while learning the language. Pro
 | Program | Folder | What it does |
 | --- | --- | --- |
 | ATM withdrawal | `02-conditionals/` | Checks a withdrawal amount against a balance and denomination rule |
+| Electricity bill calculator | `02-conditionals/` | Calculates an electricity bill using tiered per-unit rates |
 | Calculator | `02-conditionals/` | Performs arithmetic using a `switch` statement |
 | Temperature converter | `02-conditionals/` | Converts temperatures between Celsius, Fahrenheit, and Kelvin |
 | Grade calculator | `03-functions/` | Calculates a total, average, and grade using functions |
