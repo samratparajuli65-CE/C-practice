@@ -99,7 +99,7 @@ int main() {
                    "6675765456543425XXXXX\n",
                    transfer);
           } else {
-            printf("No amount has been transfered.\n");
+            printf("No amount has been transferred.\n");
           }
         } else if (choice == 4) {
           printf("Returning to main menu...");
