@@ -1,7 +1,7 @@
-// Mini Banking System
-// Author: Samrat Parajuli
-// Course: C Programming
-// Features: login, deposit, withdraw, transfer, balance inquiry.
+// * Mini Banking System
+// * Author: Samrat Parajuli
+// * Course: C Programming
+// * Features: login, deposit, withdraw, transfer, balance inquiry.
 
 #include <stdio.h>
 #include <string.h>
@@ -25,8 +25,7 @@ int sub(int b) {
   if (b > 0) {
     if (b <= balance) {
       balance -= b;
-      printf("Succeeded !!\nNPR %d has been deducted from your account.\n",
-             b);
+      printf("Succeeded !!\nNPR %d has been deducted from your account.\n", b);
       printf("Your new balance is %d.\n", balance);
       transactionCount++;
       printf("Transaction count : %d\n ", transactionCount);
@@ -41,7 +40,7 @@ int sub(int b) {
   }
 }
 
-int main(void) {
+int main() {
   int deposit;
   int choice0 = 0;
   int choice;
