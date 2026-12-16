@@ -10,6 +10,7 @@ A collection of C programming exercises written while learning the language. Pro
 | `02-conditionals/` | `if` / `else`, `switch`, and decision-making programs |
 | `03-functions/` | Functions, parameters, return values, and function prototypes |
 | `04-loops/` | `for`, `while`, `do-while`, and repetition exercises |
+| `projects/` | Small programs and games combining multiple concepts |
 
 ## Programs
 
@@ -28,6 +29,10 @@ A collection of C programming exercises written while learning the language. Pro
 | Prime number identifier | `04-loops/` | Checks whether an entered integer is prime using a `for` loop |
 | Reverse multiplication table | `04-loops/` | Prints a multiplication table in descending order |
 | Sum of natural numbers | `04-loops/` | Calculates the sum from 1 up to an entered positive integer |
+
+## Projects
+
+- `rock_paper_scissors.c`: First-to-3 game.
 
 ## What I learned
 
@@ -59,7 +64,7 @@ Replace the source-file path and output name to compile a different program.
 The repository includes a `.clang-format` configuration. Format the C files with:
 
 ```bash
-clang-format -i 02-conditionals/*.c 03-functions/*.c 04-loops/*.c
+clang-format -i 02-conditionals/*.c 03-functions/*.c 04-loops/*.c projects/*.c
 ```
 
 ## Learning note
